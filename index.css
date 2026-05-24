@@ -1,0 +1,2382 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+.clearfix:before,.clearfix:after {
+    content:"";
+    display:table; 
+  }
+  .clearfix:after {
+    clear:both;
+  }
+
+.header {
+    width: 100%;
+    /* height: 153px; */
+    background-color: #105fa5;
+}
+
+
+.header .imgs1 .box {
+    width: 1100px;
+    height: 108px;
+    margin: 0 auto;
+    background: url(./images/heabd.jpg);
+    margin-top: 0.5px solid #ccc;
+    /* background: url(./images/heabd.jpg); */
+    /* background-color: aqua; */
+}
+.header .imgs .box img {
+    /* margin-left: calc((100% - 1100px) / 2); */
+    margin: 0px;
+    padding: 0px;
+}
+
+.header .imgs2 {
+    height: 45.8px;
+    /* background: url(./images/navbd.jpg); */
+}
+
+.header .imgs2 .nav {
+    width: 1100px;
+    height: 45.8px;
+    margin: 0 auto;
+    background: url(./images/navbd.jpg);
+    /* background-color: pink; */
+     border-top: 1px solid #3977ae; 
+    
+    
+}
+.header .box .head-right {
+    position: relative;
+    width: 217px;
+    height: 70.6px;
+    float: right;
+    /* background-color: green; */
+}
+.header .box .head-right .abc {
+    position: absolute;
+    top: 45px;
+    width: 156px;
+    height: 25.6px;
+    
+    /* background-color: black; */
+}
+.header .box .head-right .abc .search-wrapper{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.header .box .head-right .abc .searchbox {
+    width: 154.4px;
+    height: 25.6px;
+    border: 0.8px solid #fff;
+    font-size: 12px;
+    background-color: transparent;
+    padding: 0 28px 0 6px;
+    font-family: 微软雅黑;
+    box-sizing: border-box;
+} 
+
+.header .box .head-right .abc .searchbox::placeholder {
+    color: #fff;  
+    opacity: 0.5;   
+}
+
+.header .box .head-right .abc .search-wrapper .search-btn {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 32px;
+    height: 24px;
+    background: url(./images/sous.png);
+    /* background: transparent; */
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+ ul {
+    list-style: none;
+}
+.header .box .head-right ul {
+    
+    margin: 0px;
+    padding: 0px;
+}
+.header .box .head-right ul li {
+    float: right;
+    width: 48px;
+    height: 26px;
+
+}
+.header .box .head-right ul li a {     
+    width: 48px;
+    margin-top: 19px;
+    height: 16px;
+    font-size: 12px;
+    color: #fff;
+     display: block;
+    text-decoration: none;
+    font-family: 微软雅黑;
+}
+
+.header .imgs2 .nav ul {
+    display: flex;
+}
+.header .nav ul li {
+    position: relative;
+    list-style: none;
+}
+
+.header .imgs2 .nav ul li a{
+    text-decoration: none;
+    display: block;
+    width: 100px;
+    height: 42px;
+    font-size: 16px;
+    line-height: 42px;
+    color: #fffeff;
+    text-align: center;
+}
+
+.header .imgs2 .nav ul li a:hover {
+    background-color: #1284e2;
+    color: #eee;
+    /* text-decoration: none; */
+} 
+
+
+.header .imgs2 .nav ul li .drop-down {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down {
+    opacity: 1;
+    visibility: visible;  
+/
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+.header .imgs2 .nav ul li .drop-down1 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 10px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down1 {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down1 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down1 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+
+/* 22 */
+.header .imgs2 .nav ul li .drop-down2 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down2 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down2 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down2 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+
+/* 3 */
+.header .imgs2 .nav ul li .drop-down3 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down3 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down3 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down3 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+
+/* 44 */
+.header .imgs2 .nav ul li .drop-down4 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down4 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down4 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down4 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+
+/* 5 */
+.header .imgs2 .nav ul li .drop-down5 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down5 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down5 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down5 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+/* 6 */
+.header .imgs2 .nav ul li .drop-down6 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down6 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down6 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down6 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+/* 7 */
+.header .imgs2 .nav ul li .drop-down7 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down7 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down7 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down7 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+/* 8 */
+.header .imgs2 .nav ul li .drop-down8 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down8 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down8 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* .header .imgs2 .nav ul li .drop-down8 li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+} */
+
+/* 9 */
+.header .imgs2 .nav ul li .drop-down9 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 100; /*元素堆叠顺序，越大越先显示*/
+    min-width: 100px;
+    width: auto;
+            
+    /* 关键：让子项竖排显示 */
+    display: flex;     /*弹性盒子*/
+    flex-direction: column; /*垂直方式显示*/
+            
+    /* 隐藏与动画效果 */
+    opacity: 0;     /*元素完全透明（看不到），但仍然可以被点击*/
+    visibility: hidden;
+}
+
+.header .imgs2 .nav ul li:hover .drop-down9 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* 下拉菜单中的链接样式 - 让文字正常显示 */
+.header .imgs2 .nav ul li .drop-down9 li a {
+    width: 100%;
+    height: 40px;
+    padding: 0px 17px;
+    line-height: 40px;
+    text-align: center;
+    color: #000;
+    font-size: 14px;
+    background: #fff;
+    white-space: nowrap;  /*强制文字在一行显示，不换行*/
+    text-align: center;
+    border: none;
+    text-decoration: none;
+}
+
+/* 轮播图 */
+.carousel {
+    width: 100%;
+    height: 435px;
+    background: url(./images/banbd.jpg) center;
+    position: relative;
+}
+
+.carousel .picture {
+    width: 1100px;
+    height: 435px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.carousel .picture .toggle {
+    width: 0;
+    height: 0;
+}
+
+/* 左侧按钮 */
+.carousel .picture .toggle .prev{
+    position: absolute;
+    left: 0;
+    top: 45%;
+    /* transform: translateY(-50%); */
+    width: 39px;
+    height: 64px;
+    border-radius: 6px;
+    background: #000 url(./images/prev.png) no-repeat 5px;
+    opacity: 0;
+    cursor: pointer;
+    visibility: hidden;
+
+}
+
+.carousel .picture:hover .toggle .prev{
+    opacity: .6;
+    visibility: visible;
+    
+}
+
+/* 右侧按钮 */
+.carousel .picture .toggle .next{
+    position: absolute;
+    right: 0;
+    top: 45%;
+    width: 39px;
+    height: 64px;
+    border-radius: 6px;
+    background: #000 url(./images/next.png) no-repeat 5px;
+    opacity: 0;
+    cursor: pointer;
+    visibility: hidden;
+
+}
+
+.carousel .picture:hover .toggle .next{
+    opacity: .6;
+    visibility: visible;
+    
+}
+
+/* 学院要闻 通知公告 */
+.inner .main1 {
+    width: 1100px;
+    height: 377px;
+    padding-top: 25px;
+    /* background-color: #105fa5; */
+    margin: 0 auto;
+}
+
+.inner .main1 .left{
+    float: left;
+    width: 718px;
+    height: 346px;
+
+    /* background-color: pink; */
+}
+
+.inner .main1 .left .top {
+    width: 718px;
+    height: 40px; 
+    margin-bottom: 6px;
+}
+
+.inner .main1 .left .top .tit {
+    display: inline-block;
+    width: 68px;
+    height: 28px;
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .main1 .left .top .more1 {
+    float: right;
+    width: 48.775px;
+    height: 28.8px;
+    font-size: 14px;
+    line-height: 28px;
+}
+
+.inner .main1 .left .picture {
+    /* float: left; */
+    position: relative;
+    display: inline-block;
+    width: 350px;
+    
+}
+
+.inner .main1 .left .picture .toggle {
+    width: 0;
+    height: 0;
+}
+
+/* 左侧按钮 */
+.inner .main1 .left .picture .toggle .prev {
+    position: absolute;
+    left: 0;
+    top: 45%;
+    width: 30px;
+    height: 50px;
+    border-radius: 6px;
+    background: #000 url(./images/prev.png) no-repeat 5px;
+    opacity: 0;
+    cursor: pointer;
+    visibility: hidden;
+}
+
+.inner .main1 .left .picture:hover .toggle .prev {
+    opacity: .6;
+    visibility: visible;
+} 
+
+/* 右侧按钮 */
+.inner .main1 .left .picture .toggle .next {
+    position: absolute;
+    right: 0;
+    top: 45%;
+    width: 30px;
+    height: 50px;
+    border-radius: 6px;
+    background: #000 url(./images/next.png) no-repeat 5px;
+    opacity: 0;
+    cursor: pointer;
+    visibility: hidden;
+}
+
+.inner .main1 .left .picture:hover .toggle .next {
+    opacity: .6;
+    visibility: visible;
+}
+
+.inner .main1 .left .picture .focus-title-bar {
+    height: 45px;
+    line-height: 45px;
+    bottom: -5px;
+    left: 0px;
+    right: 0px;
+    margin-left: 0px;
+    background-color: #f1f1f1 !important;
+}
+
+.inner .main1 .left .picture .focus-title-bar .foucs-title {
+    height: 42px;
+    line-height: 42px;
+    padding: 0 15px;
+    font-size: 16px !important;
+    display: block !important;
+}
+
+.inner .main1 .left .picture .focus-title-bar .foucs-title a {
+    color: #105fa5;
+    text-decoration: none;
+}
+
+.inner .main1 .left .picture .focus-pagination {
+    position: absolute;
+    right: 0;
+    bottom: 40px;
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.1px;
+    padding-right: 3px;
+    line-height: 25px;
+    background: url(./images/focus_bg.png) no-repeat right center;
+}
+
+.inner .main1 .left .picture .focus-pagination .focus-page {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    line-height: 12px;
+    text-align: center;
+    border-radius: 0px;
+    background-color: #fff;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.inner .main1 .left .picture .focus-pagination .focus-page span{
+    display: none;
+}
+
+.inner .main1 .left .picture .focus-pagination .focus-active {
+    background-color: #146cc1;
+    color: #fff;
+}
+
+.inner .main1 .left .mmr {
+    float: right;
+    width: 340px;
+    height: 300px;
+    
+}
+
+.inner .main1 .left .mmr .con-news-text {
+    width: 340px;
+    height: 127.6px;
+    padding-top: 5px;
+    padding-bottom: 13px;
+    box-sizing: border-box;
+}
+
+.inner .main1 .left .mmr .con-news-text .news-list .news-n1 {
+    border-bottom: 1px dashed #c7c7c7;
+    margin-bottom: 10px;
+}
+
+.inner .main1 .left .mmr .con-news-text .news-list .news-n1 .news-tittle a{
+    width: 319.6px;
+    height: 24px;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: rgba(51, 51, 51, 1);
+    font-weight: 700;
+    /* font: 240*238; */
+    font-size: 16px;
+}
+
+.inner .main1 .left .mmr .con-news-text .news-list .news-n1 .news-text {
+    width: 340px;
+    height: 0;
+    padding-top: 5px;
+    padding-bottom: 13px;
+}
+
+.inner .main1 .left .mmr .con-news-text .news-list .news-n2 {
+    width: 340px;
+    height: 64px;
+    border-bottom: 0.8px dashed #c7c7c7;
+    margin-bottom: 10px;
+}
+
+.inner .main1 .left .mmr .con-news-text .news-list .news-n2 .news-tittle a{
+    display: block;
+    width: 340px;
+    white-space: nowrap;      /* 强制一行显示 */
+    overflow: hidden;         /* 超出隐藏 */
+    /* text-overflow: ellipsis;  超出显示省略号 */
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: rgba(51, 51, 51, 1);
+    font-weight: 700;
+    /* font: 240*238; */
+    font-size: 17px;
+}
+
+.inner .main1 .left .mmr .con-news-text .news-list .news-n2 .news-text {
+    padding-top: 5px;
+    padding-bottom: 13px;
+}
+
+.inner .main1 .left .mmr .con-news-text .news-list .news-n2 .news-text a {
+    display: block;
+    width: 340px;
+    height: 22px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-decoration: none;
+    font-size: 13px;
+    color: #7a7a7a;
+}
+
+.inner .main1 .left .mmr{
+    margin-bottom: -18px;
+}
+
+.inner .main1 .left .mmr .bot-news-text .news-list .news-n1 .item a {
+    display: block;
+    width: 340px;
+    height: 34px;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 34px;
+}
+
+.inner .main1 .left .mmr .bot-news-text .news-list .news-n2 .item a {
+    display: block;
+    width: 340px;
+    height: 34px;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 34px;
+}
+
+.inner .main1 .left .mmr .bot-news-text .news-list .news-n3 .item a {
+    display: block;
+    width: 340px;
+    height: 34px;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 34px;
+}
+
+.inner .main1 .left .mmr .bot-news-text .news-list .news-n4 .item a {
+    display: block;
+    width: 340px;
+    height: 34px;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 34px;
+}
+
+.inner .main1 .right {
+    float: right;
+    width: 345px;
+    height: 363px;
+    /* padding-top: 14px; */
+    /* background-color: pink; */
+}
+
+.inner .main1 .right .top {
+    width: 345px;
+    height: 28px; 
+}
+
+.inner .main1 .right .top .tit {
+    display: inline-block;
+    width: 68px;
+    height: 28px;
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .main1 .right .top .more1 {
+    float: right;
+    /* width: 48.775px;
+    height: 28.8px; */
+    font-size: 14px;
+    line-height: 28px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n1 {
+    padding-bottom: 16px;
+    margin: 10px 0;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n1 .news-date {
+    display: block;
+    float: left;
+    margin-right: 0;
+    width: 72px;
+    height: 74px;
+    text-align: center;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n1 .news-date .news-year {
+    /* width: 72px;
+    height: 41px; */
+    background-color: #004891;
+    color: #fff;
+    font-size: 24px;
+    line-height: 41px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n1 .news-date .news-year:hover {
+    background-color: #d6bd88;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n1 .news-date .news-days {
+    /* width: 72px;
+    height: 31px; */
+    margin-top: 2px;
+    background-color: #e6e6e6;
+    color: #737373;
+    font-size: 12px;
+    font-family: '微软雅黑';
+    line-height: 31px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n1 .news-tittle {
+    float: right;
+    margin-top: 4px;
+    width: 245px;
+    height: 65.6px;
+    color: #000;
+    font-size: 15px;
+    line-height: 32px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n1 .news-tittle a {
+    
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+
+}
+
+.inner .main1 .right .con-rili .news-list .news-n2 {
+    box-sizing: border-box;
+    padding-bottom: 16px;
+    margin: 10px 0;
+    /* overflow: hidden; */
+    
+}
+
+.inner .main1 .right .con-rili .news-list .news-n2 .news-date {
+    display: block;
+    float: left;
+    margin-right: 0;
+    width: 72px;
+    height: 74px;
+    text-align: center;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n2 .news-date .news-year {
+    /* width: 72px;
+    height: 41px; */
+    background-color: #004891;
+    color: #fff;
+    font-size: 24px;
+    line-height: 41px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n2 .news-date .news-year:hover {
+    background-color: #d6bd88;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n2 .news-date .news-days {
+    /* width: 72px;
+    height: 31px; */
+    margin-top: 2px;
+    background-color: #e6e6e6;
+    color: #737373;
+    font-size: 12px;
+    font-family: '微软雅黑';
+    line-height: 31px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n2 .news-tittle {
+    float: right;
+    margin-top: 4px;
+    width: 245px;
+    color: #000;
+    font-size: 15px;
+    line-height: 32px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n2 .news-tittle a {
+    
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+
+}
+
+.inner .main1 .right .con-rili .news-list .news-n3 {
+    box-sizing: border-box;
+    padding-bottom: 16px;
+    margin: 10px 0;
+    /* overflow: hidden; */
+    
+}
+
+.inner .main1 .right .con-rili .news-list .news-n3 .news-date {
+    display: block;
+    float: left;
+    margin-right: 0;
+    width: 72px;
+    height: 74px;
+    text-align: center;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n3 .news-date .news-year {
+    /* width: 72px;
+    height: 41px; */
+    background-color: #004891;
+    color: #fff;
+    font-size: 24px;
+    line-height: 41px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n3 .news-date .news-year:hover {
+    background-color: #d6bd88;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n3 .news-date .news-days {
+    /* width: 72px;
+    height: 31px; */
+    margin-top: 2px;
+    background-color: #e6e6e6;
+    color: #737373;
+    font-size: 12px;
+    font-family: '微软雅黑';
+    line-height: 31px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n3 .news-tittle {
+    float: right;
+    margin-top: 4px;
+    width: 245px;
+    color: #000;
+    font-size: 15px;
+    line-height: 32px;
+}
+
+.inner .main1 .right .con-rili .news-list .news-n3 .news-tittle a {
+    
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+
+}
+
+.inner .background {
+    
+    background: url(./images/main3.png) no-repeat center;
+    height: 371.6px;
+}
+
+.inner .background .main2 {
+    display: block;
+    width: 1100px;
+    height: 296.6px;
+    /* background-color: pink; */
+    margin: 0 auto;
+    padding: 35px 0 40px 0;
+}
+
+.inner .background .main2 .mode1 {
+    float: left;
+    width: 350px;
+}
+
+.inner .background .main2 .mode1 .top {
+    width: 350px;
+    height: 28px;
+}
+
+.inner .background .main2 .mode1 .top .tit {
+    display: inline-block;
+    /* width: 68px;
+    height: 28px; */
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .background .main2 .mode1 .top .more1 {
+    float: right;
+    font-size: 14px;
+    line-height: 28px;
+}
+
+.inner .background .main2 .mode1 .con {
+    width: 350px;
+    padding: 6px 0;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n1 .news-text {
+    float: left;
+    /* width: 350px; */
+    color: #000;
+    font-size: 15px;
+    line-height: 24.8px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n1 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n1 .news-data {
+    float: right;
+    line-height: 25px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n2 .news-text {
+    float: left;
+    /* width: 350px; */
+    color: #000;
+    font-size: 15px;
+    line-height: 24.8px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n2 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n2 .news-data {
+    float: right;
+    line-height: 25px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n3 .news-text {
+    float: left;
+    /* width: 350px; */
+    color: #000;
+    font-size: 15px;
+    line-height: 24.8px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n3 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n3 .news-data {
+    float: right;
+    line-height: 25px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n4 .news-text {
+    float: left;
+    /* width: 350px; */
+    color: #000;
+    font-size: 15px;
+    line-height: 24.8px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n4 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n4 .news-data {
+    float: right;
+    line-height: 25px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n5 .news-text {
+    float: left;
+    /* width: 350px; */
+    color: #000;
+    font-size: 15px;
+    line-height: 24.8px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n5 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n5 .news-data {
+    float: right;
+    line-height: 25px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n6 .news-text {
+    float: left;
+    /* width: 350px; */
+    color: #000;
+    font-size: 15px;
+    line-height: 24.8px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n6 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n6 .news-data {
+    float: right;
+    line-height: 25px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n7 .news-text {
+    float: left;
+    /* width: 350px; */
+    color: #000;
+    font-size: 15px;
+    line-height: 24.8px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n7 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode1 .tu_text .news-list .news-n7 .news-data {
+    float: right;
+    line-height: 25px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode2 {
+    float: left;
+    width: 340px; 
+    margin: 0 32px;
+}
+
+.inner .background .main2 .mode2 .top {
+    width: 340px;
+    height: 28px;
+}
+
+.inner .background .main2 .mode2 .top .tit {
+    display: inline-block;
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .background .main2 .mode2 .top .more1 {
+    float: right;
+    font-size: 14px;
+    line-height: 28px;
+}
+
+.inner .background .main2 .mode2 .con {
+    width: 340px;
+    padding: 6px 0;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n1 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n1 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n1 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n2 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n2 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n2 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n3 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n3 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n3 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n4 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n4 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n4 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n5 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n5 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n5 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n6 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n6 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n6 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n7 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n7 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode2 .tu_text .news-list .news-n7 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+.inner .background .main2 .mode3 {
+    float: left;
+    width: 345px; 
+    /* margin: 0 32px; */
+}
+
+.inner .background .main2 .mode3 .top {
+    width: 345px;
+    height: 28px;
+}
+
+.inner .background .main2 .mode3 .top .tit {
+    display: inline-block;
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .background .main2 .mode3 .top .more1 {
+    float: right;
+    font-size: 14px;
+    line-height: 28px;
+}
+
+.inner .background .main2 .mode3 .con {
+    width: 345px;
+    padding: 6px 0;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n1 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n1 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n1 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n2 .news-text {
+    float: left;
+    color: #000;
+    width: 200px;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n2 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n2 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n3 .news-text {
+    float: left;
+    color: #000;
+    width: 300px;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n3 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n3 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n4 .news-text {
+    float: left;
+    color: #000;
+    width: 300px;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n4 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n4 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n5 .news-text {
+    float: left;
+    color: #000;
+    width: 300px;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n5 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n5 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n6 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n6 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n6 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n7 .news-text {
+    float: left;
+    color: #000;
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 10px;
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n7 .news-text a {
+    color: #3b3b3b;
+    text-decoration: none;
+    font-family: "微软雅黑";
+}
+
+.inner .background .main2 .mode3 .tu_text .news-list .news-n7 .news-data {
+    float: right;
+    line-height: 24px;
+    font-size: 14px;
+    color: #999;
+} 
+
+.inner .main3 {
+    width: 100%;
+    height: 752px;
+    /* background-color: pink; */
+}
+
+.inner .main3 .mod {
+    /* width: 1100px; */
+    /* height: 752px; */
+    /* margin: 0 auto; */
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.inner .main3 .mod .teacher {
+    margin-bottom: 25px;
+}
+
+.inner .main3 .mod .teacher .top {
+    width: 1100px;
+    height: 28px;
+    
+    margin: 0 auto;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ccc;
+}
+
+.inner .main3 .mod .teacher .top .tit {
+    display: inline-block;
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .teacher .top .more1 {
+    float: right;
+    font-size: 14px;
+    font-family: '微软雅黑';
+    color: #666;
+}
+
+.inner .main3 .mod .con {
+    padding: 6px 0;
+    overflow: hidden;
+    width: 1100px;
+    margin: 0 auto;
+    position: relative;
+}
+
+
+.inner .main3 .mod .tu_text .allbox {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #fff;
+    width: 2296px;
+    height: 220px;
+    margin-bottom: 25px;
+    padding: 0;
+    position: relative;
+}
+
+.inner .main3 .mod .tu_text .allbox .scroll-content {
+    display: flex;
+    height: 100%;
+}
+
+.inner .main3 .mod .tu_text .allbox .item {
+    width: 287px;
+    height: 220px;
+    background-color: #fff;
+    flex-direction: column;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    flex-shrink: 0;       /* 防止被压缩 */
+    margin-right: 20px;   /* 项目间距 */
+}
+
+.inner .main3 .mod .tu_text .allbox .content {
+    width: 287px;
+    height: 40px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.inner .main3 .mod .tu_text .allbox .content .title {
+    color: #000;
+    font-size: 16px;
+    text-align: left;
+    height: 40px;
+    line-height: 40px;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+}
+
+.inner .main3 .mod .tu_text .allbox .leftbox .item:last-child {
+    margin-right: 0;
+}
+
+.inner .main3 .mod .tu_text .allbox .item img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.inner .main3 .mod .professional .top {
+    width: 1100px;
+    height: 28px;
+    margin: 0 auto;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ccc;
+}
+
+.inner .main3 .mod .professional .top .tit {
+    display: inline-block;
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .professional .con {
+
+    padding: 6px 0;
+    height: 168px;
+}
+
+.inner .main3 .mod .professional .con .news-list {
+    width: 1130px;
+    margin: 0 auto;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n1 {
+    width: 30%;
+    float: left;
+    height: 48px;
+    border: 0.8px solid #b9c9d7;
+    background: #ebf1f5;
+    margin: 0 16px;
+    text-align: center;
+    margin-bottom: 25px !important;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n1 .news_con .news_tittle {
+    font-size: 15px;
+    line-height: 48px;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n1 .news_con .news_tittle a {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: #000;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n2 {
+    width: 30%;
+    float: left;
+    height: 48px;
+    border: 0.8px solid #b9c9d7;
+    background: #ebf1f5;
+    margin: 0 16px;
+    text-align: center;
+    margin-bottom: 25px !important;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n2 .news_con .news_tittle {
+    font-size: 15px;
+    line-height: 48px;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n2 .news_con .news_tittle a {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: #000;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n3 {
+    width: 30%;
+    float: left;
+    height: 48px;
+    border: 0.8px solid #b9c9d7;
+    background: #ebf1f5;
+    margin: 0 16px;
+    text-align: center;
+    margin-bottom: 25px !important;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n3 .news_con .news_tittle {
+    font-size: 15px;
+    line-height: 48px;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n3 .news_con .news_tittle a {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: #000;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n4 {
+    width: 30%;
+    float: left;
+    height: 48px;
+    border: 0.8px solid #b9c9d7;
+    background: #ebf1f5;
+    margin: 0 16px;
+    text-align: center;
+    margin-bottom: 25px !important;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n4 .news_con .news_tittle {
+    font-size: 15px;
+    line-height: 48px;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n4 .news_con .news_tittle a {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: #000;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n5 {
+    width: 30%;
+    float: left;
+    height: 48px;
+    border: 0.8px solid #b9c9d7;
+    background: #ebf1f5;
+    margin: 0 16px;
+    text-align: center;
+    margin-bottom: 25px !important;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n5 .news_con .news_tittle {
+    font-size: 15px;
+    line-height: 48px;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n5 .news_con .news_tittle a {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: #000;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n6 {
+    width: 30%;
+    float: left;
+    height: 48px;
+    border: 0.8px solid #b9c9d7;
+    background: #ebf1f5;
+    margin: 0 16px;
+    text-align: center;
+    margin-bottom: 25px !important;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n6 .news_con .news_tittle {
+    font-size: 15px;
+    line-height: 48px;
+}
+
+.inner .main3 .mod .professional .con .news-list .news-n6 .news_con .news_tittle a {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    color: #000;
+}
+
+.inner .main3 .mod .professional .con .more {
+    float: right;
+    margin-top: 3px;
+}
+
+.inner .main3 .mod .professional .con .more .more_link {
+    color: #525252;
+}
+
+.inner .main3 .mod .resource {
+    margin: 30px 0 20px 0;
+}
+
+.inner .main3 .mod .resource .top {
+    width: 1100px;
+    height: 28px;
+    margin: 0 auto;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ccc;
+}
+
+.inner .main3 .mod .resource {
+    margin: 30px 0 20px 0;
+}
+
+.inner .main3 .mod .resource .top .tit {
+    display: inline-block;
+    padding: 0 20px;
+    border-radius: 15px 15px 0 0;
+    font-weight: 700;
+    color: #105fa5;
+    background: #bedcf6;
+    font-size: 17px;
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .resource .con .news-list {
+    width: 1100px;
+    margin: 0 auto;
+    /* margin: 0 -7px; */
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n1 {
+    width: 145px;
+    height: 75px;
+    float: left;
+    margin: 0 7px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: url(./images/icon1.png) no-repeat;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n1 .news_con .news_tittle a{
+    display: inline-block;
+    height: 106px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 106px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n2 {
+    width: 145px;
+    height: 75px;
+    float: left;
+    margin: 0 7px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: url(./images/icon2.png) no-repeat;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n2 .news_con .news_tittle a{
+    display: inline-block;
+    height: 106px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 106px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n3 {
+    width: 145px;
+    height: 75px;
+    float: left;
+    margin: 0 7px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: url(./images/icon3.png) no-repeat;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n3 .news_con .news_tittle a{
+    display: inline-block;
+    height: 106px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 106px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n4 {
+    width: 145px;
+    height: 75px;
+    float: left;
+    margin: 0 7px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: url(./images/icon4.png) no-repeat;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n4 .news_con .news_tittle a{
+    display: inline-block;
+    height: 106px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 106px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n5 {
+    width: 145px;
+    height: 75px;
+    float: left;
+    margin: 0 7px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: url(./images/icon5.png) no-repeat;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n5 .news_con .news_tittle a{
+    display: inline-block;
+    height: 106px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 106px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n6 {
+    width: 145px;
+    height: 75px;
+    float: left;
+    margin: 0 7px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: url(./images/icon6.png) no-repeat;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n6 .news_con .news_tittle a{
+    display: inline-block;
+    height: 106px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 106px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n7 {
+    width: 145px;
+    height: 75px;
+    float: left;
+    margin-left: 1px;
+    text-align: center;
+    margin-bottom: 10px;
+    background: url(./images/icon7.png) no-repeat;
+}
+
+.inner .main3 .mod .resource .con .news-list .news-n7 .news_con .news_tittle a{
+    display: inline-block;
+    height: 106px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #3b3b3b;
+    font-family: '微软雅黑';
+    line-height: 106px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.end {
+    width: 100%;
+    background-color: #105fa5;
+}
+
+.end .inner {
+    width: 1100px;
+    margin: 0 auto;
+}
+
+.end .inner .clearfix {
+    display: block;
+    position: relative;
+}
+
+.end .inner .clearfix .top {
+    width: 1100px;
+    height: 84.8px;
+    
+}
+
+.end .inner .clearfix .top .tt {
+    float: left;
+    line-height: 34px;
+    padding: 25px 14px;
+}
+
+.end .inner .clearfix .top .tt .tit .title {
+    font-size: 14px;
+    color: #fff;
+}
+
+.end .inner .clearfix .mod {
+    float: left;
+    line-height: 34px;
+    padding: 25px 14px;
+    list-style: none;
+    opacity: .8;
+}
+
+.end .inner .clearfix .mod .news_title a {
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: '微软雅黑';
+    cursor: pointer;
+}
+
+.end .inner .clearfix .end_left {
+    display: block;
+    padding: 45px 0;
+    border-top: 1px solid #287cc6;
+}
+
+.end .inner .clearfix .end_left p {
+    color: #fff;
+    text-align: center;
+    font-weight: 400;
+    font-size: 13px;
+    font-family: '微软雅黑';
+    line-height: 28px;
+    opacity: .7;
+}
+
+.end .inner .clearfix .end_right {
+    position: absolute;
+    right: 0;
+    bottom: 20px;
+}
+
+.end .inner .clearfix .end_right .vx {
+    width: 200px;
+    height: 109.8px;
+    display: block;
+}
+
+.end .inner .clearfix .end_right .vx .clearfix .i1 {
+    float: right;
+    margin-left: 20px;
+    text-align: center;
+}
+
+.end .inner .clearfix .end_right .vx .clearfix .i1 .con img {
+    width: 80px;
+    height: 80px;
+}
+
+.end .inner .clearfix .end_right .vx .clearfix .i1 span a {
+    font-family: '微软雅黑';
+    color: #fff;
+    font-size: 12px;
+    line-height: 29px;
+    text-decoration: none;
+}
+
+.end .inner .clearfix .end_right .vx .clearfix .i2 {
+    float: right;
+    margin-left: 20px;
+    text-align: center;
+}
+
+.end .inner .clearfix .end_right .vx .clearfix .i2 .con img {
+    width: 80px;
+    height: 80px;
+}
+
+.end .inner .clearfix .end_right .vx .clearfix .i2 span a {
+    font-family: '微软雅黑';
+    color: #fff;
+    font-size: 12px;
+    line-height: 29px;
+    text-decoration: none;
+}
+
+
