@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.clearfix:before,.clearfix:after {
+    content:"";
+    display:table; 
+  }
+  .clearfix:after {
+    clear:both;
+  }
+
+.header {
+    width: 100%;
+    /* height: 153px; */
+    background-color: #105fa5;
+}
+
+.header .imgs1 .box {
+    width: 1100px;
+    height: 108px;
+    margin: 0 auto;
+    background: url(./images/heabd.jpg);
+    margin-top: 0.5px solid #ccc;
+}
+
+.hlg-wrapper {
+    background-color: #f5f5f5;
+    line-height: 1.4;
+}
+
+.hlg-wrapper .container {
+    width: 1240px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+.hlg-card {
+    width: 100%;
+    height: 800px;
+    background: #fff;
+}
+
+.hlg-card h3 {
+  font-size: 26px;
+  font-weight: normal;
+  color: #999999;
+  padding-left: 50px;
+  height: 180px;
+  line-height: 180px;
+}
+
+.hlg-form {
+  padding-left: 460px;
+}
+
+.hlg-form .hlg-form-item {
+  position: relative;
+  padding-bottom: 24px;
+}
+
+.hlg-form .hlg-form-item .msg {
+  color: #ff4d4f;
+  position: absolute;
+  left: 2px;
+  bottom: 2px;
+}
+
+.hlg-form .hlg-form-item.pl50 {
+  padding-left: 40px;
+  cursor: pointer;
+}
+
+.hlg-form .hlg-form-item span.iconfont {
+  position: absolute;
+  left: 15px;
+  top: 13px;
+  color: #666;
+  font-size: 18px;
+}
+
+.hlg-form .hlg-form-item i {
+  color: #105fa5;
+  font-size: 14px;
+}
+
+.hlg-form .hlg-form-item input {
+  width: 300px;
+  height: 50px;
+  border: 1px solid #e4e4e4;
+  padding-left: 40px;
+}
+
+.hlg-form .hlg-form-item.error input {
+  border-color: #ff4d4f;
+}
+
+.hlg-form .hlg-form-item input::placeholder {
+  color: #cccccc !important;
+}
+
+.hlg-form .hlg-form-item .submit {
+  width: 300px;
+  height: 50px;
+  background: #105fa5;
+  border-radius: 4px;
+  display: block;
+  font-size: 16px;
+  color: #fff;
+  text-align: center;
+  line-height: 50px;
+  cursor: pointer;
+}
+
+.hlg-form .hlg-form-item .code {
+  font-size: 14px;
+  position: absolute;
+  left: 210px;
+  top: 16px;
+  width: 120px;
+  color: #105fa5;
+  text-align: right;
+  text-decoration: none;
+}
+
+.hlg-form .hlg-form-item .code.ing {
+  color: #cccccc;
+}
+
+.hlg-steps {
+  display: flex;
+  justify-content: space-between;
+  width: 720px;
+  height: 96px;
+  margin: 0 auto;
+}
+
+.hlg-steps .item {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
+.hlg-steps .item .text {
+  text-align: center;
+  width: 120px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 63px;
+  color: #999;
+}
+
+.hlg-steps .item .step {
+  border: 2px solid #e4e4e4;
+  color: #ccc;
+  background: #fff;
+  border-radius: 50%;
+  line-height: 46px;
+  text-align: center;
+  font-size: 28px;
+  z-index: 999;
+  display: block;
+  position: relative;
+}
+
+.hlg-steps .item::after, .hlg-steps .item::before {
+  content: "";
+  position: absolute;
+  top: 23px;
+  left: 24px;
+  height: 2px;
+  background: #e4e4e4;
+  width: 120px;
+}
+
+.hlg-steps .item::after {
+  transform: translateX(-100%);
+}
+
+.hlg-steps .item:first-child::after {
+  display: none;
+}
+
+.hlg-steps .item:last-child::before {
+  display: none;
+}
+
+.hlg-steps .item.active .text {
+  color: #105fa5;
+}
+
+.hlg-steps .item.active .step {
+  background: #105fa5;
+  color: #fff;
+  border-color: #105fa5;
+}
+
+.hlg-steps .item.active::after, .hlg-steps .item.active::before {
+  content: "";
+  background: #105fa5;
+}
+
+.hlg-form-label {
+  padding-left: 360px;
+  margin-top: 80px;
+}
+
+.hlg-form-label .hlg-form-item {
+  position: relative;
+  padding-bottom: 24px;
+  display: flex;
+}
+
+.hlg-form-label .hlg-form-item label {
+  width: 100px;
+  padding-right: 15px;
+  text-align: right;
+  font-size: 16px;
+  height: 50px;
+  line-height: 50px;
+  color: #999;
+}
+
+.hlg-form-label .hlg-form-item input {
+  width: 300px;
+  height: 50px;
+  border: 1px solid #e4e4e4;
+  padding-left: 10px;
+}
+
+.hlg-form-label .xtx-form-item input::placeholder {
+  color: #cccccc !important;
+}
+
+.hlg-form-label .hlg-form-item input:read-only {
+  background: #f5f5f5;
+  color: #999;
+}
+
+.hlg-form-label .hlg-form-item .submit {
+  width: 300px;
+  height: 50px;
+  background: #105fa5;
+  border-radius: 4px;
+  display: block;
+  font-size: 16px;
+  color: #fff;
+  text-align: center;
+  line-height: 50px;
+}
+
+.hlg-form-label .hlg-form-item .captcha {
+  line-height: 50px;
+  height: 50px;
+}
+
+.hlg-form-label .hlg-form-item .captcha img {
+  width: 134px;
+  height: 50px;
+}
+
+.hlg-form-label .hlg-form-item .captcha a {
+  color: #105fa5;
+}
+
+.hlg-form-label .hlg-form-item .code {
+  position: absolute;
+  left: 310px;
+  top: 16px;
+  color: #105fa5;
+}
+
+.hlg-form-label .hlg-form-item .code.ing {
+  color: #cccccc;
+}
+
+.hlg-success-box {
+  padding-top: 250px;
+  text-align: center;
+  color: #999999;
+}
+
+.hlg-success-box .iconfont {
+  font-size: 80px;
+  color: #105fa5;
+}
+
+.hlg-success-box .tit {
+  font-size: 20px;
+  padding: 20px 0;
+}
+
+.hlg-success-box .desc {
+  font-size: 16px;
+  padding-bottom: 20px;
+}
+
+.hlg-success-box .btn {
+  width: 300px;
+  height: 50px;
+  background: #105fa5;
+  border-radius: 4px;
+  display: block;
+  font-size: 16px;
+  color: #fff;
+  text-align: center;
+  line-height: 50px;
+  margin: 0 auto;
+}
+
+.hlg-card .pl50 input {
+  
+  width: 13px;
+  height: 13px;
+}
+
+.hlg-card .xtx-form-item i {
+  color: #105fa5;
+  font-size: 14px;
+}
+
+input:focus {
+    outline: none !important;
+    box-shadow: none !important; 
+    border-color: #105fa5 !important;
+}

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册页面</title>
+    <link rel="stylesheet" href="./register.css">
+</head>
+<body>
+    <!-- 注册头部 -->
+    <div class="header">
+        <div class="imgs1">
+            <div class="box">
+                <img src="./images/logo.png">
+            </div>
+        </div>
+    </div>
+    <!-- 注册内容 -->
+     <div class="hlg-wrapper">
+        <div class="container">
+            <div class="hlg-card">
+                <h3>新用户注册</h3>
+                <form class="hlg-form">
+                  <div data-prop="username" class="hlg-form-item">
+                    <span class="iconfont"></span>
+                    <input name="username" type="text" placeholder="设置用户名称">
+                    <span class="msg"></span>
+                  </div>
+                  <div data-prop="phone" class="hlg-form-item">
+                    <span class="iconfont"></span>
+                    <input name="phone" type="text" placeholder="输入手机号码  ">
+                    <span class="msg"></span>
+                  </div>
+                  <div data-prop="code" class="hlg-form-item">
+                    <span class="iconfont"></span>
+                    <input name="code" type="text" placeholder="短信验证码">
+                    <span class="msg"></span>
+                    <a class="code" href="javascript:;">发送验证码</a>
+                  </div>
+                  <div data-prop="password" class="hlg-form-item">
+                    <span class="iconfont"></span>
+                    <input name="password" type="password" placeholder="设置6至20位字母、数字和符号组合">
+                    <span class="msg"></span>
+                  </div>
+                  <div data-prop="confirm" class="hlg-form-item">
+                    <span class="iconfont"></span>
+                    <input name="confirm" type="password" placeholder="请再次输入上面密码">
+                    <span class="msg"></span>
+                  </div>
+                  <div class="hlg-form-item pl50">
+                    <input type="checkbox" value="1" id="my-checkbox" class="remember" name="agree">
+                     <i class="iconfont icon-queren"></i>
+                    已阅读并同意<i>《用户服务协议》</i>
+                  </div>
+                  <div class="hlg-form-item">
+                    <button class="submit">下一步</button>
+                  </div>  
+                </form>
+            </div>
+        </div>
+     </div>
+
+     <script>
+         // 生成随机数
+         function getRandom(){
+            return Math.floor(Math.random() * 1000000).toString().padStart(6, '0');
+         }
+
+         // 1.发送短信验证码模块
+    const code = document.querySelector('.code');
+    code.addEventListener('click',function(){
+      alert (`验证码为：${getRandom()}`);
+      let i = 5;
+      code.innerHTML = `0${i}秒后重新获取`;
+      let time = setInterval(function(){
+        i--;
+        code.innerHTML = `0${i}秒后重新获取`;
+        if(i === 0){
+          clearInterval(time);
+          code.innerHTML = `重新获取`;
+        }
+      }, 1000)
+    })
+
+    // 2.验证用户名模块
+      const username = document.querySelector('[name=username]');
+      username.addEventListener('change', verifyName);
+      function verifyName(){
+        const span = username.nextElementSibling;
+        const reg = /^[a-zA-Z0-9_]{5,11}$/;
+        if(!reg.test(username.value)){
+            span.innerHTML ='输入不合法，请输入5-11位';
+            return false;
+        }
+        span.innerHTML='';
+        return true;
+      }
+
+      // 3.验证手机号码模块
+      const phone = document.querySelector('[name=phone]');
+      phone.addEventListener('change', verifyPhone);
+      function verifyPhone(){
+        const span = phone.nextElementSibling;
+        const reg = /^1(3\d|4[5,9]|5[0-35-9]|6[567]|7[0-8]|8\d|9[0-35-9])\d{8}$/; 
+        if(!reg.test(phone.value)){
+          span.innerHTML = '输入不合法，请输入正确的11位手机号码';
+          return false;
+        }
+        span.innerHTML = '';
+        return true;
+      }
+
+      // 4.验证短信验证码模块
+      const codeInput = document.querySelector('[name=code]');
+      codeInput.addEventListener('change',verifyCode);
+      function verifyCode(){
+        const span = codeInput.nextElementSibling;
+        // const reg = /^\d{6}$/;
+        if(codeInput.value !== getRandom()){
+          span.innerHTML = '验证码输入错误';
+          return false;
+        }
+        span.innerHTML = '';
+        return true;
+      }
+
+      // 5.验证密码模块
+      const password = document.querySelector('[name=password]');
+      password.addEventListener('change',verifyPassword);
+      function verifyPassword(){
+        const span = password.nextElementSibling;
+        const  reg = /^[a-zA-Z0-9_]{6,20}$/;
+        if(!reg.test(password.value)){
+          span.innerHTML = '输入不合法，请输入6-20位数字字母组成';
+          return false;
+        }
+        span.innerHTML = '';
+        return true;
+      }
+      
+      // 6.验证再次输入密码模块
+      const confirm = document.querySelector('[name=confirm]');
+      confirm.addEventListener('change',verifyConfirm);
+      function verifyConfirm(){
+        const span = confirm.nextElementSibling;
+        if(confirm.value !== password.value){
+          span.innerHTML = '两次密码输入不一致，请重新输入';
+          return false;
+        }
+        span.innerHTML = '';
+        return true;
+      }   
+      
+      // 7.同意模块
+      const queren = document.querySelector('[name=agree]');
+      queren.addEventListener('click',function(){
+        // 切换类  原来有就删掉没有就加上
+        this.classList.toggle('icon-queren2');
+      })
+
+      // 提交模块
+      const form = document.querySelector('form');
+      form.addEventListener('submit',function(e){
+        if(!queren.classList.contains('icon-queren2')){
+          alert('请勾选同意协议');
+          // 阻止提交
+          e.preventDefault();
+        }
+        if(!verifyName()) e.preventDefault();
+        if(!verifyPhone()) e.preventDefault();
+        if(!verifyCode()) e.preventDefault();
+        if(!verifyPassword()) e.preventDefault();
+        if(!verifyConfirm()) e.preventDefault();
+      })
+
+      if(isNameValid && isPhoneValid && isCodeValid && isPasswordValid && isConfirmValid){
+          alert('注册成功');
+          window.location.href = "D:/cc++/标签/work/computer/login.html";
+
+      }
+       
+     </script>
+</body>
+</html>

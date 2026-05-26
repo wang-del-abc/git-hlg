@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.clearfix:before,.clearfix:after {
+    content:"";
+    display:table; 
+  }
+  .clearfix:after {
+    clear:both;
+  }
+
+.header {
+    width: 100%;
+    /* height: 153px; */
+    background-color: #105fa5;
+}
+
+.header .imgs1 .box {
+    width: 1100px;
+    height: 108px;
+    margin: 0 auto;
+    background: url(./images/heabd.jpg);
+    margin-top: 0.5px solid #ccc;
+}
+
+.login-main {
+    width: 100%;
+    height: 435px;
+    background: url(./images/banbd.jpg) center;
+    margin-top: 100px;
+}
+
+.login-main .box {
+    width: 380px;
+    box-shadow: 0px 0px 25px 0px rgba(3, 3, 3, 0.14);
+    float: right;
+    margin-top: 60px;
+    margin-right: 200px;
+    background-color: #fff;
+    padding: 20px 40px;
+}
+
+.tab-nav {
+    display: flex;
+    justify-content: center;
+}
+
+.tab-nav .login {
+    font-size: 18px;
+    color: #333;
+    height: 35px;
+    line-height: 35px;
+}
+
+.login-main .input {
+    border: 1px solid #105fa5;
+    width: 100%;
+    height: 36px;
+    margin-top: 17px;
+    display: flex;
+    background: #CFCDCD;
+    box-sizing: border-box;
+}
+
+.login-main .input .iconfont {
+    color: #fff;
+    width: 34px;
+    height: 34px;
+    text-align: center;
+    line-height: 34px;
+    font-size: 20px;
+}
+
+.login-main .input input {
+    flex: 1;
+    padding-left: 15px;
+    background: #fff;
+    border: none;
+}
+
+.login-main .input input::placeholder {
+    color: #B3B3B3 !important;
+}
+
+.login-main .agree {
+    color: #B3B3B3;
+    padding: 17px 0;
+}
+
+.login-main .agree a {
+    color: #0673b1;
+}
+
+.login-main .button {
+    margin-bottom: 15px;
+}
+
+.login-main .button .dl {
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    background: #105fa5;
+    color: #fff;
+    display: block;
+    font-size: 16px;
+    margin-bottom: 17px;
+}
+
+.login-main .button .fr {
+    float: right;
+    text-decoration: none;
+    color: #333;
+}
+
+input:focus {
+    outline: none !important;
+    box-shadow: none !important; 
+    border-color: #105fa5 !important;
+}
+
+
+
